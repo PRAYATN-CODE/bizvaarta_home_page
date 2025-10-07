@@ -14,27 +14,27 @@ const sourceSans3 = Source_Sans_3({
 
 export const metadata: Metadata = {
   title: {
-    default: "Algo Trading | AI Algo Trading Bots | API Trading Platform | Arthalab",
-    template: "%s - Algo Trading",
+    default: "BizVaarta | WhatsApp Marketing & Chatbot Platform",
+    template: "%s - BizVaarta",
   },
   description:
-    "Arthalab is India's premier AI-powered algo trading platform. Deploy intelligent algo bots for options, equities, and futures trading. Build no-code strategies, backtest with AI, and trade via API on top brokers like AngelOne, Dhan, Aliceblue, 5paisa, Fyers, and more. From retail traders to HNI investors, our AI algo trading solutions deliver precision, speed, and consistent returns.",
-  keywords:"algo trading, algo bots, AI algo trading, algorithmic trading, algo trading bots, options algo trading, API trading, AI strategy builder, backtesting engine, automated trading bots India, HNI algo solutions",
+    "BizVaarta is a powerful WhatsApp business messaging and chatbot platform. Automate customer engagement, run bulk marketing campaigns, and deploy AI chatbots to scale your business. With features like personalized messaging, comprehensive analytics, and seamless CRM integration, BizVaarta helps businesses worldwide build stronger customer relationships and drive growth.",
+  keywords: "WhatsApp marketing, WhatsApp chatbot, bulk messaging, business automation, AI chatbot, automated responses, customer engagement, marketing platform, business messaging, lead generation",
 
   // Open Graph (Facebook, LinkedIn, WhatsApp etc.)
   openGraph: {
-    title: "Arthalab | India's Leading AI Algo Trading Platform",
+    title: "BizVaarta | Your Complete WhatsApp Engagement Platform",
     description:
-      "Experience cutting-edge AI algo trading bots for the Indian market. Trade smarter with precision automation, AI strategy builder, and live API trading.",
-    url: "https://arthalab.com",
-    siteName: "Arthalab",
+      "Revolutionize your business with our WhatsApp marketing and chatbot platform. Power your engagement, automate interactions, and grow your customer base with ease.",
+    url: "https://bizvaarta.com",
+    siteName: "BizVaarta",
     type: "website",
     images: [
       {
-        url: "https://arthalab.com/arthalabLogo2.png", // replace with actual OG image
+        url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Arthalab - AI Algo Trading Platform",
+        alt: "BizVaarta - WhatsApp Marketing & Chatbot Platform",
       },
     ],
   },
@@ -42,26 +42,26 @@ export const metadata: Metadata = {
   // Twitter (X)
   twitter: {
     card: "summary_large_image",
-    site: "@arthalab", // replace with your official Twitter handle
-    creator: "@arthalab", // optional: content creator
-    title: "Arthalab | India's Leading AI Algo Trading Platform",
-    description: "Smart AI-powered algo trading bots for Indian stock market. Automate strategies, backtest with AI, and trade via APIs with top brokers.",
-    images: ["https://arthalab.com/arthalabLogo2.png"], // same OG image or Twitter-specific
+    site: "@bizvaarta",
+    creator: "@bizvaarta",
+    title: "BizVaarta | Your Complete WhatsApp Engagement Platform",
+    description: "Automate your customer engagement with a powerful WhatsApp marketing and chatbot solution. Grow your business with targeted bulk messaging and 24/7 AI support.",
+    images: ["/logo.png"],
   },
 
   // Canonical & alternates (SEO)
   alternates: {
-    canonical: "https://arthalab.com",
+    canonical: "https://bizvaarta.com",
   },
 
   // Favicons / icons
   icons: {
     icon: "/favicon.ico",
-    apple: "/arthalabLogo2.png",
+    apple: "/icon.png",
   },
 
   // Additional metadata (optional for better SEO)
-  metadataBase: new URL("https://arthalab.com"),
+  metadataBase: new URL("https://bizvaarta.com"),
   robots: {
     index: true,
     follow: true,
